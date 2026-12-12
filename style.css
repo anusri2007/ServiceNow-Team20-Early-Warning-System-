@@ -1,0 +1,402 @@
+/* =====================================================
+   EDUPULSE - PROFESSIONAL DASHBOARD THEME
+   High Contrast | Responsive | Clean UI
+   ===================================================== */
+
+/* ---------- COLOR VARIABLES ---------- */
+:root {
+    --primary: #2457A7;
+    --primary-dark: #194786;
+    --sidebar-bg: #14243B;
+    --sidebar-hover: #203957;
+    --sidebar-active: #2C4E78;
+    --page-bg: #F4F7FC;
+    --card-bg: #FFFFFF;
+    --text-dark: #172033;
+    --text-muted: #52627A;
+    --border-color: #DBE3EF;
+}
+
+/* ---------- MAIN APPLICATION ---------- */
+html,
+body,
+[data-testid="stAppViewContainer"],
+.stApp {
+    background-color: var(--page-bg) !important;
+    color: var(--text-dark) !important;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+}
+
+[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+.block-container {
+    max-width: 1450px !important;
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+}
+
+/* ---------- MAIN HEADINGS ---------- */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-dark) !important;
+    font-weight: 700 !important;
+}
+
+h1 {
+    font-size: 30px !important;
+}
+
+h2 {
+    font-size: 25px !important;
+}
+
+h3 {
+    font-size: 20px !important;
+}
+
+p,
+li,
+.stMarkdown,
+[data-testid="stMarkdownContainer"] p {
+    color: var(--text-dark) !important;
+    line-height: 1.6 !important;
+}
+
+[data-testid="stCaptionContainer"] p {
+    color: var(--text-muted) !important;
+}
+
+/* =====================================================
+   SIDEBAR - IMPORTANT TEXT VISIBILITY FIX
+   ===================================================== */
+
+[data-testid="stSidebar"] {
+    background-color: var(--sidebar-bg) !important;
+    border-right: 1px solid #263C59 !important;
+}
+
+[data-testid="stSidebar"] > div {
+    background-color: var(--sidebar-bg) !important;
+}
+
+/* All sidebar text */
+[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
+}
+
+/* Sidebar headings */
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #FFFFFF !important;
+    font-weight: 750 !important;
+}
+
+/* Sidebar paragraph and caption */
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] small,
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] *,
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] * {
+    color: #EAF1FA !important;
+    opacity: 1 !important;
+}
+
+/* Sidebar navigation */
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 8px !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    background-color: transparent !important;
+    border-radius: 9px !important;
+    padding: 10px 12px !important;
+    margin: 3px 0 !important;
+    color: #FFFFFF !important;
+}
+
+/* Navigation text */
+[data-testid="stSidebar"] [role="radiogroup"] label p,
+[data-testid="stSidebar"] [role="radiogroup"] label span,
+[data-testid="stSidebar"] [role="radiogroup"] label div {
+    color: #FFFFFF !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+}
+
+/* Navigation hover */
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background-color: var(--sidebar-hover) !important;
+}
+
+/* Active navigation item */
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+    background-color: var(--sidebar-active) !important;
+    border-left: 4px solid #8DB7FF !important;
+}
+
+/* Sidebar buttons */
+[data-testid="stSidebar"] button {
+    background-color: #29496E !important;
+    color: #FFFFFF !important;
+    border: 1px solid #52739A !important;
+    border-radius: 8px !important;
+}
+
+[data-testid="stSidebar"] button p {
+    color: #FFFFFF !important;
+}
+
+/* Sidebar divider */
+[data-testid="stSidebar"] hr {
+    border-color: #40536C !important;
+}
+
+/* =====================================================
+   INPUT FIELDS
+   ===================================================== */
+
+input,
+textarea,
+[data-baseweb="input"] input,
+[data-baseweb="textarea"] textarea {
+    background-color: #FFFFFF !important;
+    color: #172033 !important;
+    -webkit-text-fill-color: #172033 !important;
+    border: 1px solid #CBD5E1 !important;
+    caret-color: #172033 !important;
+}
+
+/* Placeholder */
+input::placeholder,
+textarea::placeholder {
+    color: #64748B !important;
+    -webkit-text-fill-color: #64748B !important;
+    opacity: 1 !important;
+}
+
+/* Input labels */
+[data-testid="stWidgetLabel"] p,
+.stTextInput label,
+.stNumberInput label,
+.stSelectbox label {
+    color: #263449 !important;
+    font-weight: 600 !important;
+}
+
+/* Select box */
+[data-baseweb="select"] > div {
+    background-color: #FFFFFF !important;
+    color: #172033 !important;
+    border-color: #CBD5E1 !important;
+}
+
+[data-baseweb="select"] * {
+    color: #172033 !important;
+}
+
+/* Dropdown options */
+[data-baseweb="popover"] *,
+[role="listbox"] *,
+[role="option"] {
+    color: #172033 !important;
+}
+
+/* =====================================================
+   LOGIN AND SIGNUP TABS
+   ===================================================== */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 18px !important;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #34445C !important;
+}
+
+.stTabs [data-baseweb="tab"] p {
+    color: #34445C !important;
+    font-weight: 650 !important;
+}
+
+.stTabs [aria-selected="true"] p {
+    color: var(--primary) !important;
+}
+
+/* =====================================================
+   FORMS
+   ===================================================== */
+
+[data-testid="stForm"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 15px !important;
+    padding: 22px !important;
+    box-shadow: 0 3px 12px rgba(20,36,59,0.05) !important;
+}
+
+/* =====================================================
+   BUTTONS
+   ===================================================== */
+
+.stButton > button,
+.stFormSubmitButton > button,
+[data-testid="stDownloadButton"] > button {
+    background-color: var(--primary) !important;
+    color: #FFFFFF !important;
+    border: 1px solid var(--primary) !important;
+    border-radius: 9px !important;
+    min-height: 43px !important;
+    font-size: 15px !important;
+    font-weight: 650 !important;
+    transition: 0.2s ease !important;
+}
+
+.stButton > button p,
+.stFormSubmitButton > button p,
+[data-testid="stDownloadButton"] > button p {
+    color: #FFFFFF !important;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover,
+[data-testid="stDownloadButton"] > button:hover {
+    background-color: var(--primary-dark) !important;
+    border-color: var(--primary-dark) !important;
+    color: #FFFFFF !important;
+}
+
+/* =====================================================
+   DASHBOARD CARDS
+   ===================================================== */
+
+.metric-card,
+.panel,
+.hero {
+    background-color: #FFFFFF !important;
+    color: var(--text-dark) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 14px !important;
+    padding: 20px !important;
+    box-shadow: 0 3px 12px rgba(20,36,59,0.05) !important;
+}
+
+/* Metric labels */
+.metric-label {
+    color: #52627A !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* Metric values */
+.metric-value {
+    color: #172033 !important;
+    font-size: 30px !important;
+    font-weight: 750 !important;
+}
+
+/* Metric notes */
+.metric-note {
+    color: #64748B !important;
+    font-size: 13px !important;
+}
+
+/* Section titles */
+.section-title {
+    color: #172033 !important;
+    font-size: 21px !important;
+    font-weight: 750 !important;
+    margin: 22px 0 12px !important;
+}
+
+/* Welcome banner */
+.hero h2,
+.hero p {
+    color: #172033 !important;
+}
+
+/* =====================================================
+   STREAMLIT METRICS
+   ===================================================== */
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 12px !important;
+    padding: 16px !important;
+}
+
+[data-testid="stMetric"] label,
+[data-testid="stMetric"] [data-testid="stMetricLabel"],
+[data-testid="stMetric"] [data-testid="stMetricValue"],
+[data-testid="stMetric"] [data-testid="stMetricDelta"] {
+    color: #172033 !important;
+}
+
+/* =====================================================
+   DATA TABLES
+   ===================================================== */
+
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+}
+
+[data-testid="stDataFrame"] * {
+    color: #172033 !important;
+}
+
+/* =====================================================
+   ALERT MESSAGES
+   ===================================================== */
+
+[data-testid="stAlert"] {
+    border-radius: 10px !important;
+}
+
+[data-testid="stAlert"] p {
+    font-weight: 550 !important;
+}
+
+/* =====================================================
+   CHARTS
+   ===================================================== */
+
+[data-testid="stPlotlyChart"] {
+    background-color: #FFFFFF !important;
+    border-radius: 12px !important;
+    padding: 5px !important;
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+   ===================================================== */
+
+@media screen and (max-width: 768px) {
+
+    .block-container {
+        padding: 1rem !important;
+    }
+
+    h1 {
+        font-size: 24px !important;
+    }
+
+    h2 {
+        font-size: 21px !important;
+    }
+
+    [data-testid="stForm"] {
+        padding: 15px !important;
+    }
+
+    .metric-value {
+        font-size: 24px !important;
+    }
+}
